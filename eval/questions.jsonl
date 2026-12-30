@@ -1,0 +1,23 @@
+{"question": "How do I enable Row Level Security on a table?", "sources": ["database/postgres/row-level-security.mdx", "database/tables.mdx"]}
+{"question": "Can I stop certain users from seeing particular columns in a table?", "sources": ["database/postgres/column-level-security.mdx"]}
+{"question": "Why do I get a 'must be owner' error when my migration turns on RLS for storage.objects?", "sources": ["database/postgres/roles.mdx"]}
+{"question": "how do i let people log in with just their email, no password", "sources": ["auth/auth-email-passwordless.mdx"]}
+{"question": "People try my app without signing up. How do I keep their data when they register later?", "sources": ["auth/auth-anonymous/convert.mdx", "auth/auth-anonymous.mdx"]}
+{"question": "How can I stop bots from creating fake accounts on my signup form?", "sources": ["auth/auth-captcha.mdx"]}
+{"question": "My users get logged out after some time. How long does a login last?", "sources": ["auth/sessions.mdx"]}
+{"question": "How do I ask for a code from an authenticator app at login?", "sources": ["auth/auth-mfa/totp.mdx"]}
+{"question": "After signing in, users land on the wrong page. What should I configure?", "sources": ["auth/redirect-urls.mdx"]}
+{"question": "Verification emails stop arriving after a few signups. What should I do in production?", "sources": ["auth/auth-smtp.mdx", "auth/rate-limits.mdx"]}
+{"question": "I want to add a user's role into their token. How?", "sources": ["auth/auth-hooks/custom-access-token-hook.mdx"]}
+{"question": "Can I require stronger passwords and block leaked ones?", "sources": ["auth/password-security.mdx"]}
+{"question": "Can my company's employees log in through our SAML identity provider?", "sources": ["auth/enterprise-sso/auth-sso-saml.mdx", "auth/enterprise-sso.mdx"]}
+{"question": "What is the biggest file I can upload, and can I change that?", "sources": ["storage/uploads/file-limits.mdx"]}
+{"question": "Large video uploads fail halfway on a slow network. What should I use?", "sources": ["storage/uploads/resumable-uploads.mdx"]}
+{"question": "How do I allow each user to see only their own files?", "sources": ["storage/security/access-control.mdx", "storage/security/ownership.mdx"]}
+{"question": "Can I resize images on the fly when serving them?", "sources": ["storage/serving/image-transformations.mdx"]}
+{"question": "I replaced a file but visitors still see the old one. Why?", "sources": ["storage/cdn/smart-cdn.mdx", "storage/cdn/purge-cdn-cache.mdx"]}
+{"question": "How do I give someone temporary access to a private file?", "sources": ["storage/serving/downloads.mdx"]}
+{"question": "Can I use AWS S3 tools with Supabase storage? What keys do I need?", "sources": ["storage/s3/authentication.mdx"]}
+{"question": "What is the difference between a public and a private bucket?", "sources": ["storage/buckets/fundamentals.mdx"]}
+{"question": "How can I remove many files from a bucket through code?", "sources": ["storage/management/delete-objects.mdx"]}
+{"question": "Is it possible to recover an older copy of a file I overwrote?", "sources": ["storage/buckets/object-versioning.mdx"]}

@@ -63,6 +63,7 @@ pydantic_core==2.50.5
 Pygments==2.21.1
 python-dotenv==1.2.5
 PyYAML==6.0.5
+rank-bm25==0.2.2
 regex==2026.12.32
 requests==2.34.2
 requests-toolbelt==1.0.0
