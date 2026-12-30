@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException
 from groq import RateLimitError
 from pydantic import BaseModel, Field
 
-from app.rag import answer
+from app.agent import agent
 
 app = FastAPI(title="SaaS Support RAG")
 
@@ -14,9 +14,11 @@ class Query(BaseModel):
 @app.post("/ask")
 def ask(query: Query):
     try:
-        text, sources = answer(query.question)
+        result = agent.invoke({"question": query.question})
     except RateLimitError:
         raise HTTPException(429, "Model rate limit reached. Try again shortly.")
-    if "based on the documentation" in text:
-        sources = []
-    return {"answer": text, "sources": sources}
+    return {
+        "action": result["action"],
+        "answer": result["reply"],
+        "sources": result["sources"],
+    }
